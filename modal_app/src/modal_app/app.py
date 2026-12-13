@@ -107,7 +107,7 @@ RATE_LIMIT_WINDOW_S = 60 * 60
 # A global ceiling, separate from the per-address one: a link that escapes is many
 # addresses. This is a safety net, not the budget itself - the credit gate is the
 # real limit. Counted in UTC so the reset is predictable.
-DAILY_RENDER_MAX = 50
+DAILY_RENDER_MAX = 1000
 
 # The 4-step distilled LoRA: 64 MiB, published for 2.1 specifically. It declares no
 # licence of its own and inherits the base model's research licence - see the
