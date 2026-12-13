@@ -101,7 +101,7 @@ INFLIGHT_TTL_S = 10 * 60
 # snapshot ("credit:..."), so per-address keys are prefixed "ip:" to keep the
 # namespaces from colliding.
 RATE_LIMIT_NAME = "image-editor-rate"
-RATE_LIMIT_MAX = 10
+RATE_LIMIT_MAX = 1000
 RATE_LIMIT_WINDOW_S = 60 * 60
 
 # A global ceiling, separate from the per-address one: a link that escapes is many
